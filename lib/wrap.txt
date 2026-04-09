@@ -1,0 +1,43 @@
+import 'package:flutter/material.dart';
+
+void main() {
+   runApp(const App());
+}
+
+class App extends StatelessWidget {
+  const App({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      // title: "Demo Project",
+      home: Scaffold(
+        appBar: AppBar(
+          title: Text("demo project",),
+          backgroundColor: Colors.blue,
+          ),
+          body: Container(
+            width: double.infinity,
+            color: Colors.grey[400],
+            height: 400,
+            child: Wrap(
+              spacing: 12,
+              alignment:WrapAlignment.center,
+              runAlignment: WrapAlignment.center,
+              crossAxisAlignment: WrapCrossAlignment.center,
+
+              runSpacing: 12,
+              children: [
+                Container(color: const Color.fromARGB(31, 192, 32, 32), width: 80,height: 45,),
+                Container(color: Colors.black,width: 50,height: 45,),
+                Container(color: Colors.amberAccent,width: 80,height: 45,),
+                Container(color: const Color.fromARGB(31, 192, 32, 32), width: 80,height: 45,),
+                Container(color: Colors.black,width: 90,height: 45,),
+                Container(color: Colors.amberAccent,width: 80,height: 45,)
+              ],
+            ),
+          ),
+      ),
+    );
+  }
+}
